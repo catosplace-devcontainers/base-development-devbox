@@ -4,7 +4,7 @@ This repository can be used to scaffold a portable, isolated development environ
 
 ## Development
 
-If you're planning to contribute to this project, see the Contributor Guide, which includes development environment setup using Jetify [Devbox][].
+If you're planning to contribute to this project, see the [Contributor Guide](./CONTRIBUTING.md), which includes development environment setup using Jetify [Devbox][].
 
 [Boilerplate]: https://boilerplate.gruntwork.io/
 [Devbox]: https://www.jetify.com/devbox
