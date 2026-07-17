@@ -1,4 +1,4 @@
-# Contributing
+# Contributor Guide
 
 Thank you for your interest in contributing! This guide provides an overview of the contribution process and links to the documentation you'll need to get started.
 
