@@ -18,7 +18,7 @@ To create a reproducible development environment, this project uses **Jetify Dev
 
 ## Development Workflow
 
-The recommended development workflow, including building, testing, and running the project locally, is documented in the development guides.
+The recommended development workflow, including building, testing, and running the project locally, is documented in the [Development Guide](docs/development/README.md).
 
 ## Submitting Changes
 
